@@ -1,4 +1,4 @@
-﻿/**
+/**
  * 语言配置 (CommonJS 格式)
  * 供 languageConfig.ts 和脚本化语言配置共同使用
  *
@@ -6,10 +6,11 @@
  */
 
 const fallbackLng = 'en'
-const languages = [fallbackLng, 'zh-CN', 'ja', 'de', 'fr', 'ko']
+const languages = [fallbackLng, 'vi', 'zh-CN', 'ja', 'de', 'fr', 'ko']
 
 const HREFLANG_MAP = {
   'en': 'en',
+  'vi': 'vi',
   'zh-CN': 'zh',
   'ja': 'ja',
   'de': 'de',

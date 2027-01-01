@@ -6,6 +6,8 @@
  */
 
 import { HREFLANG_MAP } from './hreflangMap.cjs'
+// Đăng ký locale tiếng Việt cho dayjs ở một chỗ duy nhất (các component lịch đều import file này)
+import 'dayjs/locale/vi'
 
 // 语言元数据类型
 export interface LanguageMetadata {
@@ -24,6 +26,13 @@ export const LANGUAGE_METADATA: Record<string, LanguageMetadata> = {
     dayjsLocale: 'en-gb',
     hreflang: HREFLANG_MAP.en,
     dateLocale: 'en-US',
+  },
+  'vi': {
+    code: 'vi',
+    label: 'Tiếng Việt',
+    dayjsLocale: 'vi',
+    hreflang: HREFLANG_MAP.vi || 'vi',
+    dateLocale: 'vi-VN',
   },
   'zh-CN': {
     code: 'zh-CN',
