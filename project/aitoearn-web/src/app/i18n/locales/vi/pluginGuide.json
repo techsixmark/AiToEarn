@@ -1,0 +1,144 @@
+{
+  "seo": {
+    "title": "Hướng dẫn tiện ích trình duyệt - Cài đặt tiện ích AiToEarn",
+    "description": "Hướng dẫn từng bước cài đặt và sử dụng tiện ích trình duyệt AiToEarn để tự động đăng và quản lý nội dung mạng xã hội.",
+    "keywords": "tiện ích trình duyệt, hướng dẫn tiện ích, hướng dẫn cài đặt, tiện ích Chrome, tự động hóa mạng xã hội, AiToEarn"
+  },
+  "title": "Hướng dẫn tiện ích trình duyệt",
+  "lastUpdated": "Cập nhật lần cuối",
+  "introduction": "Hướng dẫn này sẽ chỉ cho bạn cách cài đặt và sử dụng tiện ích trình duyệt AiToEarn, giúp bạn quản lý tài khoản mạng xã hội và đăng nội dung thuận tiện hơn.",
+  "recommendedBrowser": {
+    "title": "Trình duyệt khuyên dùng",
+    "content": "Edge và Google Chrome. Hướng dẫn bên dưới dùng Google Chrome cho mọi ví dụ."
+  },
+  "tableOfContents": "Mục lục",
+  "sections": {
+    "installation": "Cài đặt tiện ích",
+    "manualInstall": "Cài đặt thủ công",
+    "manualInstallDesc": "Dành cho bản tải mới nhất qua GitHub và bản tải mới nhất cho Trung Quốc",
+    "authorize": "Ủy quyền tiện ích",
+    "loginAccount": "Đăng nhập tài khoản mạng xã hội",
+    "syncAccount": "Đồng bộ tài khoản"
+  },
+  "steps": {
+    "step1": {
+      "title": "Bước 1: Mở hộp thoại quản lý tiện ích",
+      "content": "Trên trang nền tảng AiToEarn, nhấn vào biểu tượng tiện ích ở góc trên bên phải để mở hộp thoại quản lý tiện ích trình duyệt.",
+      "caption": "Nhấn nút Tiện ích ở góc trên bên phải"
+    },
+    "step2": {
+      "title": "Bước 2: Tải tiện ích xuống",
+      "content": "Chọn cách tải trong hộp thoại rồi nhấn để tải tiện ích xuống.",
+      "caption": "Chọn kênh tải xuống trong hộp thoại tiện ích",
+      "note": "Lưu ý về các kênh tải xuống:",
+      "channels": {
+        "chrome": {
+          "title": "Chrome Web Store:",
+          "content": " Chúng tôi khuyên bạn cài đặt từ Chrome Web Store, nhưng việc xét duyệt của cửa hàng có thể mất thời gian. Khi tính năng mới được phát hành sớm, phiên bản trên Chrome Web Store có thể vẫn là bản cũ. Nếu chưa cần ngay các tính năng mới nhất, bạn có thể chờ xét duyệt xong. Chrome Web Store cũng tự động cập nhật tiện ích. Nếu cần gói tiện ích mới nhất, hãy dùng Tải bản mới nhất (Trung Quốc) hoặc Tải bản mới nhất qua GitHub."
+        },
+        "github": {
+          "title": "Tải bản mới nhất qua GitHub:",
+          "content": " Kênh này cung cấp gói tiện ích mới nhất. Các bản cập nhật tiện ích trình duyệt được phát hành tại đây trước, sau đó mới gửi lên Chrome Web Store, thường mất thêm 4-5 ngày để xét duyệt."
+        },
+        "china": {
+          "title": "Tải bản mới nhất (Trung Quốc):",
+          "content": " Người dùng tại Trung Quốc đại lục không dùng được Chrome Web Store có thể tải gói tiện ích mới nhất từ kênh này."
+        }
+      },
+      "updateNote": {
+        "prefix": "Lưu ý: người dùng cài đặt từ Tải bản mới nhất (Trung Quốc) hoặc Tải bản mới nhất qua GitHub vẫn sẽ nhận được cập nhật tự động từ Chrome Web Store sau khi xét duyệt xong. Nếu cần cập nhật sớm hơn, vui lòng xem",
+        "linkText": "hướng dẫn cập nhật thủ công",
+        "suffix": "."
+      }
+    },
+    "step3": {
+      "title": "Bước 3: Kiểm tra trạng thái cài đặt",
+      "content": "Sau khi cài đặt, nhấn nút tiện ích của trình duyệt để kiểm tra xem đã cài đặt thành công chưa.",
+      "caption": "Tìm tiện ích AiToEarn trên thanh tiện ích của trình duyệt"
+    },
+    "step4": {
+      "title": "Bước 4: Vào trang chi tiết tiện ích",
+      "content": "Nếu cài đặt thành công, nhấn vào tiện ích để vào trang chi tiết tiện ích."
+    },
+    "step5": {
+      "title": "Bước 5: Ủy quyền cho tiện ích",
+      "notLoggedInContent": "Nếu bạn chưa đăng nhập trên trang chủ AiToEarn, nhấn \"Về trang chủ\" để đến trang chủ AiToEarn và đăng nhập.",
+      "notLoggedInCaption": "Nhấn 'Về trang chủ' để đăng nhập trước",
+      "loggedInContent": "Nếu bạn đã đăng nhập trên trang chủ AiToEarn, nhấn \"Ủy quyền ngay\" để ủy quyền.",
+      "loggedInCaption": "Nhấn 'Ủy quyền ngay' để ủy quyền cho tiện ích"
+    },
+    "step6": {
+      "title": "Bước 6: Xác nhận tiện ích đã sẵn sàng",
+      "content": "Đã cấp quyền thành công. Tiếp theo, mở nền tảng AiToEarn, tải lại trang và bạn sẽ thấy tiện ích đã sẵn sàng. Nhấn vào đó để xem chi tiết.",
+      "caption1": "Ủy quyền thành công",
+      "caption2": "Quay lại nền tảng AiToEarn để kiểm tra trạng thái tiện ích"
+    },
+    "step7": {
+      "title": "Bước 7: Xem thông tin tài khoản",
+      "content": "Nếu bạn đã đăng nhập vào các nền tảng được tiện ích hỗ trợ, bạn sẽ thấy tiện ích đã lấy được các tài khoản tương ứng.",
+      "loginContent": "Nhấn nút \"Tiện ích\" để xem trạng thái đăng nhập tài khoản. Nếu hiển thị chưa đăng nhập, vui lòng đăng nhập vào nền tảng mạng xã hội tương ứng trước.",
+      "caption": "Kiểm tra trạng thái đăng nhập tài khoản Xiaohongshu"
+    },
+    "step7b": {
+      "title": "Đăng nhập tài khoản Xiaohongshu",
+      "content": "Nhấn \"Đăng nhập ngay\" để chuyển đến trang Xiaohongshu và đăng nhập. Sau khi đăng nhập, bạn còn cần đăng nhập vào Trung tâm nhà sáng tạo.",
+      "caption1": "Vào nhanh Trung tâm nhà sáng tạo từ góc trên bên phải",
+      "caption2": "Sau khi đăng nhập, tải lại trang để thấy tài khoản đã được ủy quyền",
+      "importantNote": "Lưu ý quan trọng",
+      "importantNoteContent": "Trang chủ Xiaohongshu và Trung tâm nhà sáng tạo cần được đăng nhập riêng. Tiện ích chỉ hoạt động bình thường sau khi đã đăng nhập cả hai."
+    },
+    "step8": {
+      "title": "Bước 8: Đồng bộ tài khoản",
+      "content": "Bạn có thể đồng bộ tài khoản sang mục quản lý tài khoản tại đây. Nhấn nút [Đồng bộ], tài khoản sẽ được đồng bộ vào cơ sở dữ liệu của chúng tôi.",
+      "caption": "Nhấn nút 'Đồng bộ' để đồng bộ tài khoản"
+    },
+    "step9": {
+      "title": "Xem kết quả đồng bộ",
+      "content": "Quay lại trang chủ AiToEarn và nhấn \"Kênh của tôi\" để vào trang quản lý tài khoản.",
+      "caption1": "Nhấn 'Kênh của tôi' để vào quản lý tài khoản",
+      "caption2": "Bạn có thể thấy tài khoản Xiaohongshu đã được đồng bộ thành công"
+    },
+    "complete": {
+      "title": "Hoàn tất",
+      "content": "Giờ bạn có thể sử dụng nền tảng AiToEarn bình thường!"
+    }
+  },
+  "manualInstall": {
+    "tip": "Mẹo",
+    "tipPrefix": "Nếu bạn đã cài đặt tiện ích từ Chrome Web Store, bạn có thể bỏ qua phần này và chuyển thẳng đến phần",
+    "tipLinkText": "Ủy quyền tiện ích",
+    "tipSuffix": ".",
+    "step1": {
+      "title": "Vào trang quản lý tiện ích",
+      "content": "Nhấn vào menu ba chấm ở góc trên bên phải trình duyệt rồi nhấn để vào trang \"Quản lý tiện ích\"."
+    },
+    "step2": {
+      "title": "Bật chế độ nhà phát triển",
+      "content": "Ở góc trên bên phải trang tiện ích, bật \"Chế độ dành cho nhà phát triển\"."
+    },
+    "step3": {
+      "title": "Tìm gói đã tải xuống",
+      "content": "Mở thư mục tải xuống của trình duyệt và tìm gói tiện ích .crx đã tải xuống."
+    },
+    "step4": {
+      "title": "Kéo gói vào trang tiện ích",
+      "content": "Kéo gói tiện ích .crx vào khu vực tiện ích của trình duyệt."
+    },
+    "step5": {
+      "title": "Xác nhận cài đặt tiện ích",
+      "content": "Nhấn \"Thêm tiện ích\" trong hộp thoại xác nhận để cài đặt tiện ích."
+    },
+    "step6": {
+      "title": "Tắt chế độ nhà phát triển",
+      "content": "Sau khi cài đặt xong, bạn có thể tắt chế độ dành cho nhà phát triển."
+    }
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "q1": {
+      "question": "Vì sao tiện ích vẫn hiển thị chưa đăng nhập sau khi tôi đã đăng nhập Xiaohongshu?",
+      "answer": "Có thể bạn chưa đăng nhập vào Trung tâm nhà sáng tạo của Xiaohongshu. Trên trang chủ Xiaohongshu, nhấn nút ở góc trên bên phải để đăng nhập nhanh vào Trung tâm nhà sáng tạo của Xiaohongshu."
+    }
+  },
+  "viewGuide": "Xem hướng dẫn"
+}

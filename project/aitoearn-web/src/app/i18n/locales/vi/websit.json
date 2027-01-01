@@ -1,0 +1,27 @@
+{
+  "privacyPolicy": {
+    "title": "Chính sách quyền riêng tư - Cách chúng tôi bảo vệ dữ liệu của bạn",
+    "description": "Đọc chính sách quyền riêng tư của AiToEarn để hiểu cách chúng tôi thu thập, sử dụng, lưu trữ và bảo vệ thông tin cá nhân của bạn. Xử lý dữ liệu tuân thủ GDPR cho nền tảng quản lý mạng xã hội của chúng tôi.",
+    "keywords": "chính sách quyền riêng tư, bảo vệ dữ liệu, thông tin cá nhân, tuân thủ GDPR, bảo mật dữ liệu, quyền riêng tư người dùng, AiToEarn"
+  },
+  "termsOfService": {
+    "title": "Điều khoản dịch vụ - Thỏa thuận người dùng và nguyên tắc",
+    "description": "Xem điều khoản dịch vụ của AiToEarn, bao gồm quyền của người dùng, nguyên tắc nội dung, điều khoản thanh toán và quy định sử dụng nền tảng cho dịch vụ quản lý mạng xã hội của chúng tôi.",
+    "keywords": "điều khoản dịch vụ, thỏa thuận người dùng, quy định nền tảng, nguyên tắc nội dung, điều khoản thanh toán, điều khoản AiToEarn"
+  },
+  "dataDeletion": {
+    "title": "Hướng dẫn xóa dữ liệu - Xóa tài khoản và dữ liệu của bạn",
+    "description": "Hướng dẫn từng bước để xóa tài khoản AiToEarn và dữ liệu cá nhân của bạn. Tìm hiểu về chính sách lưu giữ dữ liệu và gửi yêu cầu xóa dữ liệu.",
+    "keywords": "xóa dữ liệu, xóa tài khoản, quyền riêng tư, xóa bỏ dữ liệu, xóa tài khoản vĩnh viễn, quyền được lãng quên, AiToEarn"
+  },
+  "dataProtection": {
+    "title": "Thỏa thuận bảo vệ dữ liệu - GDPR và tuân thủ",
+    "description": "Thỏa thuận bảo vệ dữ liệu của AiToEarn nêu rõ các tiêu chuẩn xử lý dữ liệu tuân thủ GDPR, các biện pháp bảo mật và quyền của bạn đối với dữ liệu cá nhân.",
+    "keywords": "bảo vệ dữ liệu, tuân thủ GDPR, xử lý dữ liệu, bảo mật dữ liệu, quyền riêng tư, bên kiểm soát dữ liệu, AiToEarn"
+  },
+  "extensionPrivacy": {
+    "title": "Quyền riêng tư của tiện ích trình duyệt - Sử dụng dữ liệu và quyền truy cập",
+    "description": "Tìm hiểu cách tiện ích trình duyệt AiToEarn xử lý dữ liệu của bạn. Tìm hiểu về các quyền truy cập, cách thu thập dữ liệu và các biện pháp bảo mật cho tiện ích Chrome của chúng tôi.",
+    "keywords": "quyền riêng tư tiện ích, tiện ích trình duyệt, tiện ích Chrome, quyền truy cập dữ liệu, thu thập dữ liệu của tiện ích, tiện ích AiToEarn"
+  }
+}

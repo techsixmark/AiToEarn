@@ -1,0 +1,17 @@
+{
+  "youtubeAuth": "Ủy quyền YouTube",
+  "authDescription": "Vui lòng nhập địa chỉ email của bạn để ủy quyền YouTube",
+  "email": "Email",
+  "enterEmail": "Nhập địa chỉ email của bạn",
+  "authorize": "Ủy quyền",
+  "pleaseEnterEmail": "Vui lòng nhập địa chỉ email",
+  "invalidEmail": "Vui lòng nhập địa chỉ email hợp lệ",
+  "authFailed": "Ủy quyền thất bại, vui lòng thử lại sau",
+  "checkAuth": "checkAuth",
+  "uploadVideo": "Tải video lên",
+  "needAuthFirst": "Cần ủy quyền trước",
+  "uploadFailed": "Tải lên thất bại",
+  "uploadSuccess": "Tải lên thành công",
+  "checkFailed": "Kiểm tra thất bại",
+  "alreadyAuthorized": "Đã ủy quyền"
+}

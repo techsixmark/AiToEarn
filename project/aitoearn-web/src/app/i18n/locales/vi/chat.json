@@ -1,0 +1,237 @@
+{
+  "input": {
+    "placeholder": "Tạo video quảng cáo dọc dài 8 giây cho set Sushi mới của chúng tôi. Dùng nhạc jazz sôi động, cận cảnh cá hồi tươi, tạo phụ đề và kết thúc bằng logo.",
+    "send": "Gửi",
+    "stop": "Dừng",
+    "uploading": "Đang tải lên...",
+    "upload": "Tải lên",
+    "linkPromotionPlan": "Liên kết Hộp nháp (cho phép agent thao tác trên hộp nháp của bạn)",
+    "selectPromotionPlan": "Chọn Hộp nháp",
+    "noPromotionPlan": "Chưa có hộp nháp",
+    "clearSelection": "Bỏ chọn"
+  },
+  "message": {
+    "thinking": "Đang suy nghĩ...",
+    "error": "Thao tác thất bại, vui lòng thử lại",
+    "loadFailed": "Tải thất bại",
+    "connectionInterrupted": "Kết nối bị gián đoạn"
+  },
+  "error": {
+    "insufficientCredits": {
+      "title": "Không đủ điểm Agent",
+      "content": "Bạn không đủ điểm Agent, vui lòng đăng ký gói thành viên",
+      "okText": "OK"
+    }
+  },
+  "agentNotice": {
+    "title": "Lưu ý",
+    "description": "Agent này vẫn đang trong giai đoạn thử nghiệm. Tính năng và chất lượng tạo đang được cải thiện liên tục, nên kết quả có thể chưa ổn định hoặc chưa đáp ứng hoàn toàn kỳ vọng. Điểm sẽ bị trừ bình thường theo mức sử dụng thực tế, và hiện chưa hỗ trợ hoàn tiền hay bồi thường cho sự chênh lệch về kết quả tạo. Bạn nên thử với lượng nhỏ trước khi quyết định dùng tiếp. Cảm ơn bạn đã thông cảm và ủng hộ.",
+    "doNotShowAgain": "Không hiện lại",
+    "cancel": "Hủy",
+    "confirm": "Tiếp tục"
+  },
+  "task": {
+    "newChat": "Cuộc trò chuyện mới",
+    "delete": "Xóa",
+    "deleteConfirm": "Bạn có chắc muốn xóa cuộc trò chuyện này?",
+    "deleteSuccess": "Đã xóa",
+    "deleteFailed": "Xóa thất bại",
+    "status": {
+      "running": "Đang chạy",
+      "completed": "Hoàn tất",
+      "requiresAction": "Cần thao tác",
+      "failed": "Thất bại"
+    },
+    "rate": "Đánh giá",
+    "favorite": "Yêu thích",
+    "unfavorite": "Bỏ yêu thích",
+    "editTitle": "Sửa tiêu đề",
+    "share": "Chia sẻ",
+    "titleLabel": "Tiêu đề tác vụ",
+    "titlePlaceholder": "Nhập tiêu đề tác vụ",
+    "titleUpdated": "Đã cập nhật tiêu đề",
+    "moreActions": "Thêm"
+  },
+  "home": {
+    "title": "Tôi có thể giúp gì cho bạn?",
+    "recentTasks": "Tác vụ gần đây",
+    "viewAll": "Xem tất cả",
+    "noTasks": "Chưa có tác vụ nào",
+    "startChat": "Bắt đầu sáng tạo",
+    "aiCreation": "Sáng tạo bằng AI",
+    "supportUpload": "Hỗ trợ tải lên hình ảnh/video",
+    "enterToSend": "Nhấn Enter để gửi",
+    "connectTools": "Đăng lên",
+    "loginRequired": "Vui lòng đăng nhập trước",
+    "defaultImageGroup": "Nhóm hình ảnh mặc định",
+    "defaultVideoGroup": "Nhóm video mặc định",
+    "materialLibrary": "Thư viện tư liệu",
+    "affiliateReward": "Kiếm $716.4",
+    "imageMaterial": "Hình ảnh",
+    "videoMaterial": "Video",
+    "agentAssets": "Tư liệu do AI tạo",
+    "noData": "Không có dữ liệu"
+  },
+  "history": {
+    "meta": {
+      "title": "Lịch sử tác vụ AI - Cuộc trò chuyện và bản ghi tạo",
+      "description": "Xem và quản lý các tác vụ AI Agent của bạn, gồm lịch sử trò chuyện, nhật ký sử dụng AI và lịch sử tạo video. Hỗ trợ phân trang, đánh giá tác vụ và quản lý lịch sử.",
+      "keywords": "bản ghi tác vụ AI, lịch sử trò chuyện, lịch sử AI Agent, quản lý tác vụ, nhật ký sử dụng AI, lịch sử tạo video, lịch sử, đánh giá tác vụ, bản ghi chat AI, lịch sử quy trình, bản ghi sáng tạo nội dung, lịch sử sáng tạo AI"
+    },
+    "title": "Lịch sử tác vụ",
+    "empty": "Chưa có tác vụ nào",
+    "loadMore": "Tải thêm",
+    "loading": "Đang tải...",
+    "logs": "Nhật ký sử dụng",
+    "logsTitle": "Nhật ký sử dụng AI",
+    "logsEmpty": "Chưa có bản ghi sử dụng",
+    "logsLoading": "Đang tải nhật ký...",
+    "logsError": "Không tải được nhật ký",
+    "pageInfo": "Trang {{page}} / {{totalPages}}, tổng {{total}} bản ghi",
+    "logType": {
+      "agent": "AI Agent",
+      "chat": "AI Chat"
+    },
+    "logFields": {
+      "model": "Model",
+      "channel": "Kênh",
+      "points": "Điểm đã dùng",
+      "duration": "Thời lượng",
+      "taskId": "ID tác vụ"
+    },
+    "videoHistory": "Lịch sử video",
+    "videoHistoryTitle": "Lịch sử tạo video",
+    "videoHistoryEmpty": "Chưa có bản ghi tạo video",
+    "videoGeneration": "Tạo video",
+    "videoSize": "Kích thước video",
+    "videoDuration": "Thời lượng video",
+    "prompt": "Prompt",
+    "progress": "Tiến độ",
+    "previewVideo": "Xem trước video",
+    "playVideo": "Phát video",
+    "downloadVideo": "Tải video xuống",
+    "logStatus": {
+      "success": "Thành công",
+      "failed": "Thất bại",
+      "pending": "Đang chờ"
+    },
+    "videoStatus": {
+      "pending": "Đang chờ",
+      "processing": "Đang xử lý",
+      "completed": "Hoàn tất",
+      "failed": "Thất bại"
+    },
+    "duration": {
+      "seconds": "s",
+      "minutes": "m",
+      "secondsUnit": "s"
+    },
+    "searchPlaceholder": "Tìm tác vụ...",
+    "favoriteOnly": "Mục yêu thích",
+    "emptyFavorites": "Chưa có tác vụ yêu thích",
+    "emptySearch": "Không tìm thấy tác vụ phù hợp",
+    "clearFilters": "Xóa bộ lọc"
+  },
+  "rating": {
+    "title": "Đánh giá và nhận xét",
+    "submit": "Gửi",
+    "cancel": "Hủy",
+    "requireComment": "Vui lòng để lại nhận xét khi đánh giá thấp",
+    "saveSuccess": "Đã lưu",
+    "saveFailed": "Lưu thất bại",
+    "noRating": "Chưa đánh giá",
+    "commentLabel": "Nhận xét (không bắt buộc)",
+    "commentPlaceholder": "Viết nhận xét của bạn...",
+    "commentRequiredIfLow": "Cần nêu lý do khi đánh giá dưới 3",
+    "loading": "Đang tải...",
+    "feedbackPrompt": "Phản hồi của bạn giúp chúng tôi cải thiện",
+    "submitSuccess": "Đã gửi, cảm ơn phản hồi của bạn!"
+  },
+  "detail": {
+    "title": "Chi tiết cuộc trò chuyện",
+    "continuePlaceholder": "Tiếp tục cuộc trò chuyện...",
+    "back": "Quay lại",
+    "workflowProcess": "Quy trình AI",
+    "waitingResponse": "Đang chờ AI phản hồi...",
+    "scrollToBottom": "Về cuối trang"
+  },
+  "media": {
+    "video": "Video",
+    "image": "Hình ảnh",
+    "document": "Tài liệu",
+    "audio": "Âm thanh",
+    "edit": "Sửa media",
+    "remove": "Gỡ media",
+    "uploadFailed": "Tải lên thất bại, vui lòng thử lại",
+    "uploadCancelled": "Đã hủy tải lên"
+  },
+  "workflow": {
+    "toolCallCompleted": "Đã gọi xong công cụ",
+    "toolResult": "Đã trả về kết quả",
+    "processing": "Đang xử lý..."
+  },
+  "toolDetail": {
+    "input": "Tham số đầu vào",
+    "output": "Kết quả thực thi",
+    "noResult": "Chưa có kết quả"
+  },
+  "action": {
+    "connectChannel": "Kết nối kênh",
+    "connectChannelDesc": "Bạn chưa kết nối tài khoản {{platform}}. Vui lòng kết nối tài khoản kênh để đăng nội dung.",
+    "connectNow": "Kết nối ngay",
+    "addChannel": "Thêm kênh",
+    "addChannelDesc": "Bạn chưa kết nối tài khoản {{platform}} nào. Vui lòng thêm kênh để đăng nội dung.",
+    "addChannelNow": "Thêm kênh",
+    "updateAuth": "Cập nhật ủy quyền",
+    "updateAuthDesc": "Ủy quyền tài khoản {{platform}} của bạn đã hết hạn. Vui lòng ủy quyền lại.",
+    "reauthorize": "Ủy quyền lại",
+    "loginChannel": "Đăng nhập kênh",
+    "loginChannelDesc": "Vui lòng đăng nhập tài khoản {{platform}} của bạn trước.",
+    "goLogin": "Đăng nhập",
+    "readyToPublish": "Sẵn sàng đăng",
+    "readyToPublishDesc": "Nội dung đã sẵn sàng và có thể đăng lên {{platform}}.",
+    "goPublish": "Đến trang đăng",
+    "insufficientCredits": "Không đủ điểm",
+    "insufficientCreditsDesc": "Tác vụ đã tạm dừng. Vui lòng nạp điểm để tiếp tục.",
+    "rechargeCredits": "Nạp điểm",
+    "action": "Thao tác",
+    "actionDesc": "Vui lòng hoàn tất thao tác sau",
+    "continue": "Tiếp tục"
+  },
+  "publishDetail": {
+    "title": "Chi tiết đăng bài",
+    "loading": "Đang tải...",
+    "publishing": "Đang đăng...",
+    "published": "Đã đăng",
+    "failed": "Thất bại",
+    "unpublished": "Đang chờ",
+    "viewWork": "Xem bài đăng",
+    "noTitle": "Không có tiêu đề",
+    "retry": "Thử lại"
+  },
+  "pluginPublish": {
+    "autoPublishIn": "Tự động đăng lên {{platform}} sau {{seconds}}s",
+    "publishNow": "Đăng ngay",
+    "cancel": "Hủy",
+    "publishing": "Đang đăng lên {{platform}}...",
+    "doNotCloseBrowser": "Đang đăng bài, vui lòng không đóng cửa sổ trình duyệt này",
+    "publishSuccess": "Đăng thành công!",
+    "publishFailed": "Đăng thất bại",
+    "retryPublish": "Thử lại",
+    "viewWork": "Xem bài đăng",
+    "pluginNotReady": "Tiện ích chưa sẵn sàng, vui lòng cài đặt và ủy quyền cho tiện ích trước",
+    "noAccountFound": "Không tìm thấy tài khoản đăng bài khả dụng",
+    "goPublish": "Đến trang đăng",
+    "pluginNotInstalled": "Chưa cài đặt tiện ích trình duyệt nên không thể đăng,",
+    "installPlugin": "Nhấn để cài đặt tiện ích",
+    "platformNotLogged": "Bạn chưa đăng nhập {{platform}} trên trình duyệt này,",
+    "goLogin": "Đăng nhập",
+    "retry": "Thử lại",
+    "stage": {
+      "download": "Đang tải tài nguyên xuống...",
+      "upload": "Đang tải lên...",
+      "publish": "Đang đăng...",
+      "complete": "Đã đăng"
+    }
+  }
+}

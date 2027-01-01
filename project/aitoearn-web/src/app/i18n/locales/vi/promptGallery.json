@@ -1,0 +1,157 @@
+{
+  "prompts": {
+    "title1": "Bóng người giữa thác mã số",
+    "title2": "Phượng hoàng lửa hồi sinh từ tro tàn",
+    "title3": "Phi thuyền xuyên qua lỗ sâu liên sao",
+    "title4": "Samurai cyber rút kiếm trong đêm mưa",
+    "item1": "Model: Veo 3.1 Fast\nDuration: 6 seconds\nResolution: 720 × 1280 (9:16 portrait)\n\nScene: Human silhouette in digital code waterfall\n\nFirst frame/cover requirements:\n- Green code streams cascading from the top\n- Clear human outline in the center, high-tech aesthetic\n\nTimeline:\n- 0-1s: Dense green code rain pouring from above\n- 1-3s: A human silhouette gradually emerges in the code stream, code flowing around it\n- 3-5s: The figure opens its eyes (emitting blue glow), reaches out to touch the code\n- 5-6s: Light bursts where the code is touched, spreading outward, fading out\n\nEffects: Matrix code rain, holographic scan lines, data particles, ray-traced reflections\nBackground: Pure black space, only code glow\nStyle: Matrix aesthetic, black-green color scheme, high-tech texture\nCamera: Fixed front view, slight push-in",
+    "item2": "Model: Veo 3.1 Fast\nDuration: 6 seconds\nResolution: 720 × 1280 (9:16 portrait)\n\nScene: Flame phoenix rising from ashes\n\nFirst frame/cover requirements:\n- Phoenix silhouette centered, surrounded by flame particles\n- Dark background contrasting the firelight, strong visual impact\n\nTimeline:\n- 0-1s: Ashes accumulate in darkness, faint embers flickering\n- 1-3s: Flames suddenly erupt, phoenix outline gradually taking shape\n- 3-5s: Phoenix fully spreads its wings, flame feathers scatter, particles splash\n- 5-6s: Phoenix takes flight, flame trail behind, camera moves up and fades out\n\nEffects: Flame particles, falling embers, heat wave distorting air, dynamic lighting\nBackground: Pure black abyss, illuminated only by firelight\nStyle: Epic CG, orange-red-gold tones, cinematic lighting\nCamera: Low angle looking up, slow upward pan following",
+    "item3": "Model: Veo 3.1 Fast\nDuration: 6 seconds\nResolution: 1280 × 720 (16:9 landscape)\n\nScene: Spaceship traversing interstellar wormhole\n\nFirst frame/cover requirements:\n- Ship centered, surrounded by wormhole ring\n- Spectacular starfield background, stunning composition\n\nTimeline:\n- 0-1s: Ship hovers before the massive wormhole entrance, energy vortex rotating\n- 1-3s: Ship engines ignite, plunging into the wormhole, space-time begins to warp\n- 3-5s: During traversal, colorful light streaks rush past, nebulae stretch and deform\n- 5-6s: Ship emerges from the other end, facing a new galaxy, fade out\n\nEffects: Energy vortex, light-speed stretch effect, space-time distortion, engine trails, nebula particles\nBackground: Deep space nebula, distant galaxies, wormhole energy ring\nStyle: Interstellar/Star Wars aesthetic, grand epic feel, HDR high dynamic range\nCamera: Following the ship, from stationary to high-speed acceleration",
+    "item4": "Model: Veo 3.1 Fast\nDuration: 6 seconds\nResolution: 1280 × 720 (16:9 landscape)\n\nScene: Cyber samurai drawing sword in rainy night\n\nFirst frame/cover requirements:\n- Samurai standing sideways, hand on sword hilt\n- Neon lights reflecting on armor, raindrops frozen in air\n\nTimeline:\n- 0-1s: Rainy street at night, samurai stands with back to camera, neon lights flickering\n- 1-2s: Samurai suddenly turns, hand gripping hilt (slow motion)\n- 2-4s: Sword drawn from sheath, blade light cuts through rain curtain, slicing raindrops (super slow motion)\n- 4-5s: Sword returns to sheath, raindrops resume falling\n- 5-6s: Samurai turns and walks away, disappearing into the rain mist, fade out\n\nEffects: Blade light trail, details of sliced raindrops, slow-motion rain, neon reflections, steam mist\nBackground: Cyberpunk Japanese street, neon signs, wet ground reflections\nStyle: Devil May Cry/Cyberpunk samurai aesthetic, cyan-purple neon colors, cinematic slow motion\nCamera: Medium side shot, switching to front close-up during the strike"
+  },
+  "badge": "🎨 Thư viện cảm hứng prompt",
+  "title": "Ví dụ nổi bật",
+  "titleHighlight": "Bắt đầu sáng tạo nhanh",
+  "subtitle": "Khám phá các ví dụ nổi bật, áp dụng chỉ với một lần nhấn để bắt đầu sáng tạo",
+  "applyButton": "Áp dụng ngay",
+  "collapseButton": "Thu gọn",
+  "expandButton": "Xem thêm",
+  "expandCount": "mục",
+  "appliedToast": "✓ Đã áp dụng prompt",
+  "loadedAll": "Đã tải hết",
+  "promptsCount": "prompt",
+  "noResults": "Không tìm thấy prompt phù hợp",
+  "tryOtherKeywords": "Hãy thử tìm bằng từ khóa khác",
+  "modal": {
+    "promptLabel": "Prompt:",
+    "applyButton": "Áp dụng ngay",
+    "materialsLabel": "Tư liệu tham khảo",
+    "materialsHint": "Các tư liệu này sẽ được thêm vào nội dung nhập của bạn khi áp dụng"
+  },
+  "badges": {
+    "edit": "Chỉnh sửa",
+    "generate": "Tạo ảnh từ văn bản"
+  },
+  "categories": {
+    "all": "Tất cả",
+    "recommend": "Đề xuất",
+    "image": "Tạo hình ảnh"
+  },
+  "filters": {
+    "all": "Tất cả",
+    "generate": "Tạo ảnh từ văn bản",
+    "edit": "Chỉnh sửa ảnh",
+    "searchPlaceholder": "Tìm theo tiêu đề..."
+  },
+  "apply": "Áp dụng",
+  "agentFeatures": {
+    "title": "Tính năng chính của Aitoearn",
+    "subtitle": "Các tính năng đặc trưng, chỉ cần một lần nhấn",
+    "platforms": "Nền tảng được hỗ trợ",
+    "helperTitle": "Đăng bài chỉ với một câu lệnh",
+    "helperExample": "Ví dụ: Tạo ảnh về \"ẩm thực đường phố\" theo phong cách tranh sơn dầu và gợi ý giờ đăng cho Instagram",
+    "categories": {
+      "contentGeneration": "Tạo nội dung",
+      "editing": "Chỉnh sửa và hậu kỳ",
+      "localization": "Bản địa hóa và tối ưu",
+      "publishing": "Đăng bài và phân phối",
+      "automation": "Tự động hóa",
+      "analytics": "Phân tích và insight",
+      "interaction": "Tương tác và vận hành"
+    },
+    "items": {
+      "inspiration": {
+        "title": "Cảm hứng sáng tạo",
+        "desc": "Gợi ý chủ đề và mẫu sáng tạo dựa trên đặc điểm tài khoản và xu hướng"
+      },
+      "oneClickScript": {
+        "title": "Kịch bản một chạm",
+        "desc": "Tự động tạo kịch bản video ngắn / bài viết và chi tiết storyboard từ từ khóa hoặc prompt"
+      },
+      "multiTemplates": {
+        "title": "Mẫu đa phong cách",
+        "desc": "Cung cấp nhiều mẫu phong cách video và nội dung, chuyển đổi chỉ với một lần nhấn"
+      },
+      "imageGenerate": {
+        "title": "Tạo hình ảnh",
+        "desc": "Tạo hình ảnh chất lượng cao từ prompt, hỗ trợ nhiều phong cách và kiểu đầu ra"
+      },
+      "videoGenerate": {
+        "title": "Tạo video",
+        "desc": "Tạo bản nháp video ngắn từ kịch bản hoặc prompt, kèm gợi ý nhạc và cảnh quay"
+      },
+      "highlight": {
+        "title": "Dựng highlight",
+        "desc": "Tự động phát hiện khoảnh khắc cao trào và tạo clip highlight theo mẫu"
+      },
+      "storyboard": {
+        "title": "Thiết kế storyboard",
+        "desc": "Tự động tạo timeline, lời thoại và danh sách cảnh quay, hỗ trợ xuất file"
+      },
+      "coverSuggestion": {
+        "title": "Ảnh bìa và ảnh thu nhỏ",
+        "desc": "Tạo nhiều phương án ảnh bìa và gợi ý ảnh thu nhỏ tối ưu lượt nhấn"
+      },
+      "download": {
+        "title": "Tải xuống và chuyển đổi tư liệu",
+        "desc": "Lấy video từ các nền tảng, tải hàng loạt ở nhiều độ phân giải và chuyển đổi định dạng"
+      },
+      "videoTranslation": {
+        "title": "Dịch video",
+        "desc": "Hỗ trợ khớp khẩu hình theo khuôn mặt, nhân bản giọng nói và xuất phụ đề gắn cứng/phụ đề rời"
+      },
+      "platformAdapt": {
+        "title": "Điều chỉnh theo nền tảng",
+        "desc": "Tự động điều chỉnh độ dài nội dung, nhịp độ và định dạng theo quy định của nền tảng đích"
+      },
+      "topicTag": {
+        "title": "Gợi ý chủ đề và hashtag",
+        "desc": "Gợi ý chủ đề và hashtag giá trị cao dựa trên xu hướng và lịch sử tài khoản"
+      },
+      "seo": {
+        "title": "Tối ưu SEO và từ khóa",
+        "desc": "Đưa ra gợi ý tối ưu tìm kiếm và khả năng hiển thị cho nội dung và mô tả"
+      },
+      "schedule": {
+        "title": "Đăng theo lịch",
+        "desc": "Hỗ trợ lên lịch một lần, lặp lại, theo múi giờ và tự động đăng"
+      },
+      "multiPlatform": {
+        "title": "Phân phối đa nền tảng",
+        "desc": "Cấu hình một lần, tự động đồng bộ và đăng lên nhiều kênh"
+      },
+      "smartTime": {
+        "title": "Gợi ý thời điểm thông minh",
+        "desc": "Đề xuất thời điểm đăng tối ưu dựa trên dữ liệu lịch sử để tăng tối đa độ tiếp cận"
+      },
+      "sse": {
+        "title": "Tác vụ streaming (SSE)",
+        "desc": "Truyền kết quả tạo theo thời gian thực, trả về từng phần và hỗ trợ hủy"
+      },
+      "taskManagement": {
+        "title": "Quản lý tác vụ",
+        "desc": "Tạo/dừng/xem/xóa tác vụ, đánh giá và nhận xét; hỗ trợ chuyển tiếp và nhân bản tác vụ"
+      },
+      "workflow": {
+        "title": "Quy trình mở rộng được",
+        "desc": "Hỗ trợ quy trình nhiều bước và trình xử lý hành động tùy chỉnh để nối chuỗi tự động hóa phức tạp"
+      },
+      "videoUnderstanding": {
+        "title": "Phân tích video",
+        "desc": "Tự động nhận diện cảm xúc, nhân vật và sự kiện để tạo thẻ và chương"
+      },
+      "report": {
+        "title": "Báo cáo và insight",
+        "desc": "Tự động tạo báo cáo hiệu quả đăng bài và gợi ý tăng trưởng để đánh giá và tối ưu"
+      },
+      "commentAssistant": {
+        "title": "Trợ lý bình luận và tin nhắn",
+        "desc": "Tự động tạo gợi ý trả lời và mẫu trả lời hàng loạt để tăng tương tác"
+      },
+      "audienceInsight": {
+        "title": "Insight khán giả",
+        "desc": "Cung cấp chân dung khán giả và phân tích sở thích nội dung để định hướng chủ đề và nhắm mục tiêu"
+      }
+    }
+  }
+}

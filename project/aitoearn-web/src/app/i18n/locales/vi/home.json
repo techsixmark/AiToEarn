@@ -1,0 +1,463 @@
+{
+  "dropToUpload": "Thả để tải lên",
+  "announcement": {
+    "text": "AiToEarn dùng Agent để đáp ứng mọi nhu cầu nội dung của bạn. Trong quá trình chạy, Agent gọi nhiều công cụ nên có thể mất chút thời gian. Bạn có thể thoát bất cứ lúc nào và xem tiến độ tác vụ sau."
+  },
+  "releaseBanner": {
+    "tag": "Phát hành v0.8.0",
+    "text": "Xây dựng và mở rộng quy trình AI với tiện ích và một Marketplace sôi động."
+  },
+  "header": {
+    "logo": "Aitoearn",
+    "nav": {
+      "home": "Trang chủ",
+      "marketplace": "Marketplace",
+      "pricing": "Bảng giá",
+      "status": "Trạng thái",
+      "docs": "Tài liệu",
+      "blog": "Blog",
+      "download": "Tải xuống",
+      "brand": "Thương hiệu",
+      "resources": "Tài nguyên"
+    },
+    "getStarted": "Bắt đầu"
+  },
+  "hero": {
+    "stars": "105.2k",
+    "starsText": "sao trên",
+    "github": "GitHub",
+    "title": "AI Agent tiếp thị nội dung\ntốt nhất",
+    "subtitle": "Từ hôm nay, quản lý mạng xã hội dễ dàng hơn với AI. AiToEarn cung cấp giải pháp trọn gói từ ý tưởng sáng tạo, sản xuất nội dung, phân phối nội dung đến quản lý tương tác, đưa AI đến gần bạn hơn.",
+    "getStarted": "Bắt đầu",
+    "useMobilePhone": "dùng trên điện thoại"
+  },
+  "seo": {
+    "title": "Trình tạo video và nội dung bằng AI cho hơn 15 nền tảng mạng xã hội",
+    "description": "AiToEarn là trợ lý tăng trưởng mạng xã hội chạy bằng AI của bạn. Tạo video, hình ảnh và nội dung bằng AI, rồi đăng lên hơn 15 nền tảng như TikTok, YouTube, Instagram, Facebook và X chỉ với một cú nhấp. Tích hợp tạo nội dung bằng AI, dựng video thông minh, chuyển đổi phong cách, dịch video, khám phá xu hướng, theo dõi thương hiệu và bảng điều khiển tương tác hợp nhất cho nhà sáng tạo và doanh nghiệp.",
+    "keywords": "tiếp thị nội dung AI, quản lý mạng xã hội bằng AI, tạo video AI, đăng bài đa nền tảng, tạo nội dung AI, tự động hóa mạng xã hội, tiếp thị TikTok, tiếp thị YouTube, tiếp thị Instagram, AI Agent, phân phối nội dung, công cụ cho influencer, viết nội dung bằng AI, AI dựng video, theo dõi thương hiệu, AiToEarn"
+  },
+  "agentGenerator": {
+    "title": "Tôi có thể giúp gì cho bạn?",
+    "subtitle": "Trợ lý tăng trưởng AI của bạn"
+  },
+  "aiGeneration": {
+    "inputPlaceholder": "Nhập ý tưởng nội dung, AI sẽ tạo một bài đăng hoàn chỉnh cho bạn...",
+    "generateButton": "Bắt đầu tạo",
+    "generating": "Đang tạo...",
+    "emptyPromptAlert": "Vui lòng nhập prompt để tạo nội dung",
+    "createTaskFailed": "Tạo tác vụ thất bại",
+    "uploadSuccess": "Đã tải ảnh lên",
+    "uploadFailed": "Tải ảnh lên thất bại, vui lòng thử lại",
+    "taskCreatedSuccess": "Đã tạo tác vụ",
+    "thinking": "AI đang suy nghĩ...",
+    "topicPrefix": "Chủ đề sáng tạo: ",
+    "generatedTitlePrefix": "Tiêu đề đã tạo: ",
+    "descriptionPrefix": "📄 ",
+    "failedReasonPrefix": "Lý do thất bại: ",
+    "taskTimeout": "Tác vụ quá thời gian, vui lòng thử lại sau",
+    "status": {
+      "thinking": "AI đang suy nghĩ...",
+      "waiting": "Đang chờ...",
+      "generatingContent": "Đang tạo nội dung",
+      "generatingImage": "Đang tạo ảnh",
+      "generatingVideo": "Đang tạo video",
+      "generatingText": "Đang tạo văn bản",
+      "completed": "Hoàn tất!",
+      "failed": "Thất bại",
+      "cancelled": "Đã hủy"
+    },
+    "channelAuthRequired": "Vui lòng thêm và ủy quyền một kênh trước",
+    "channelAuthExpired": "Ủy quyền kênh đã hết hạn, vui lòng ủy quyền lại",
+    "channelNotSupported": "Nền tảng này không hỗ trợ đăng trực tiếp",
+    "taskStopped": "Đã dừng tạo",
+    "stopTaskFailed": "Dừng tác vụ thất bại",
+    "newConversation": "Đã bắt đầu cuộc trò chuyện mới",
+    "generatingWarning": "Đang tạo nội dung, vui lòng dừng tác vụ hiện tại trước",
+    "conversationId": "ID cuộc trò chuyện",
+    "startNewConversation": "Bắt đầu cuộc trò chuyện mới",
+    "currentCost": "Chi phí hiện tại",
+    "aiGenerationProcess": "Quá trình AI tạo nội dung",
+    "waitingAiResponse": "Đang chờ AI phản hồi...",
+    "uploadImage": "Tải ảnh lên",
+    "removeImage": "Xóa ảnh",
+    "agentMode": "Chế độ Agent",
+    "imageGeneration": "Tạo ảnh",
+    "videoGeneration": "Tạo video",
+    "draftBox": "Hộp nháp",
+    "batchPublish": "Đăng hàng loạt",
+    "stopGeneration": "Dừng tạo",
+    "sendMessage": "Gửi tin nhắn",
+    "inspirationPrompt": "Có ý tưởng? Bắt đầu sáng tạo chỉ với một câu",
+    "onboardingTitle": "Chưa biết bắt đầu sáng tạo từ đâu?",
+    "onboardingDescription": "Bắt đầu sáng tạo chỉ với một câu",
+    "gotIt": "Đã hiểu",
+    "saveDraftFailed": "Lưu bản nháp thất bại",
+    "saveDraftSuccess": "Đã lưu bản nháp",
+    "noDraftGroupFound": "Không tìm thấy nhóm bản nháp khả dụng, vui lòng tạo nhóm trước",
+    "noDraftGroup": "Không tìm thấy nhóm bản nháp khả dụng",
+    "unknownError": "Lỗi không xác định",
+    "needAddChannel": "Cần thêm kênh",
+    "channelNotAdded": "Bạn chưa thêm kênh {platform}. Bạn có muốn thêm ngay không?",
+    "goAdd": "Thêm ngay",
+    "cancel": "Hủy",
+    "channelAuthExpiredTitle": "Ủy quyền kênh đã hết hạn",
+    "channelAuthExpiredContent": "Ủy quyền kênh của bạn đã hết hạn. Bạn có muốn ủy quyền lại không?",
+    "reauthorize": "Ủy quyền lại",
+    "needLoginChannel": "Cần đăng nhập kênh",
+    "needLogin": "Cần đăng nhập",
+    "pleaseLoginChannel": "Vui lòng đăng nhập tài khoản kênh này trước",
+    "goLogin": "Đăng nhập",
+    "needBindChannel": "Kết nối kênh",
+    "needBindChannelTitle": "Kết nối kênh",
+    "needBindChannelContent": "Không tìm thấy tài khoản {{platform}}. Vui lòng thêm tài khoản {{platform}} để đăng bài.",
+    "goBind": "Thêm kênh",
+    "platformRequiresPlugin": "Nền tảng này cần đăng qua tiện ích, vui lòng ủy quyền tiện ích trước",
+    "needAuthorizePlugin": "Cần ủy quyền tiện ích",
+    "pluginAuthorizeDescription": "Nền tảng này cần đăng qua tiện ích, vui lòng nhấp vào đây để ủy quyền tiện ích",
+    "noAccountFound": "Không tìm thấy tài khoản cho nền tảng này, vui lòng thêm tài khoản trước",
+    "publishTaskSubmitted": "Đã gửi tác vụ đăng bài đến tiện ích",
+    "publishingViaPlugin": "Đang đăng qua tiện ích...",
+    "pluginPublishFailed": "Đăng qua tiện ích thất bại"
+  },
+  "plugin": {
+    "platformNeedsPlugin": "Nền tảng này cần đăng qua tiện ích, vui lòng ủy quyền tiện ích trước",
+    "authorizePluginTitle": "Cần ủy quyền tiện ích",
+    "authorizePluginDescription": "Nền tảng này cần đăng qua tiện ích, vui lòng nhấp vào đây để ủy quyền tiện ích",
+    "noAccountFound": "Không tìm thấy tài khoản cho nền tảng này, vui lòng thêm tài khoản trước",
+    "publishTaskSubmitted": "Đã gửi tác vụ đăng bài đến tiện ích",
+    "publishingViaPlugin": "Đang đăng qua tiện ích...",
+    "publishFailed": "Đăng qua tiện ích thất bại"
+  },
+  "status": {
+    "generatingInProcess": "Đang tạo nội dung, vui lòng dừng tác vụ hiện tại trước",
+    "stopGenerating": "Dừng tạo",
+    "sendMessage": "Gửi tin nhắn"
+  },
+  "messages": {
+    "generatingInProcessStopFirst": "Đang tạo nội dung, vui lòng dừng tác vụ hiện tại trước",
+    "newConversationStarted": "Đã bắt đầu cuộc trò chuyện mới",
+    "draftSavedSuccessfully": "Đã lưu bản nháp",
+    "saveDraftFailed": "Lưu bản nháp thất bại",
+    "noDraftGroupFound": "Không tìm thấy nhóm bản nháp khả dụng, vui lòng tạo nhóm trước",
+    "createDraftGroupFirst": "Không tìm thấy nhóm bản nháp khả dụng"
+  },
+  "platformNames": {
+    "douyin": "Douyin",
+    "xhs": "Xiaohongshu",
+    "wxSph": "WeChat Channels",
+    "KWAI": "Kwai",
+    "youtube": "YouTube",
+    "wxGzh": "Tài khoản chính thức WeChat",
+    "bilibili": "Bilibili",
+    "twitter": "Twitter",
+    "tiktok": "TikTok",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "threads": "Threads",
+    "pinterest": "Pinterest",
+    "linkedin": "LinkedIn"
+  },
+  "channel": {
+    "addChannelRequiredTitle": "Cần thêm kênh",
+    "addChannelRequiredContent": "Bạn chưa thêm kênh {platform}. Bạn có muốn thêm ngay không?",
+    "goToAdd": "Thêm ngay",
+    "authExpiredTitle": "Ủy quyền kênh đã hết hạn",
+    "authExpiredContent": "Ủy quyền kênh của bạn đã hết hạn. Bạn có muốn ủy quyền lại không?",
+    "reauthorize": "Ủy quyền lại",
+    "loginRequiredTitle": "Cần đăng nhập kênh",
+    "loginRequiredContent": "Vui lòng đăng nhập tài khoản kênh này trước",
+    "goToLogin": "Đăng nhập"
+  },
+  "guide": {
+    "aiInputTitle": "Chưa biết bắt đầu sáng tạo từ đâu?",
+    "aiInputDescription": "Bắt đầu sáng tạo chỉ với một câu"
+  },
+  "download": {
+    "downloadNow": "Tải xuống ngay"
+  },
+  "wechat": {
+    "officialAccount": "Tài khoản chính thức WeChat",
+    "communityOfficialAccount": "Tài khoản chính thức của cộng đồng"
+  },
+  "brandBar": {
+    "title": "Các nền tảng mạng xã hội được hỗ trợ"
+  },
+  "buildSection": {
+    "badge": "Tính năng 1",
+    "title": "Đăng nội dung",
+    "titleBlue": " — Một cú nhấp, đa nền tảng",
+    "features": {
+      "hotTopic": {
+        "title": "Phân phối khắp nơi",
+        "description": "Đăng lên nhiều nền tảng toàn cầu nhất (Douyin, Kwai, WeChat, Bilibili, Rednote, Facebook, Instagram, TikTok, LinkedIn, Threads, YouTube, Pinterest, X)."
+      },
+      "international": {
+        "title": "Lên lịch theo lịch biểu",
+        "description": "Lên kế hoạch và điều phối nội dung như một cuốn lịch trên mọi nền tảng. Bảng điều khiển hợp nhất: quản lý mọi tương tác ở một nơi."
+      }
+    },
+    "carouselHint": "Dùng con lăn chuột để chuyển ảnh"
+  },
+  "hotspotSection": {
+    "badge": "Tính năng 2",
+    "title": "Điểm nóng nội dung — Cỗ máy truyền cảm hứng viral",
+    "titleBlue": "Thư viện mẫu và radar xu hướng",
+    "features": {
+      "hotTopic": {
+        "title": "Thư viện mẫu",
+        "description": "Khám phá cách người khác tạo bài đăng đạt hơn 10.000 lượt thích."
+      },
+      "international": {
+        "title": "Radar xu hướng",
+        "description": "Nắm bắt tức thì các xu hướng viral mới nhất, giảm áp lực cho nhà sáng tạo."
+      }
+    },
+    "carouselHint": "Dùng con lăn chuột để chuyển ảnh"
+  },
+  "searchSection": {
+    "badge": "Tính năng 3",
+    "title": "Tìm kiếm nội dung — Thấu hiểu thương hiệu và thị trường",
+    "titleBlue": "Theo dõi thương hiệu và khám phá nội dung",
+    "features": {
+      "hotTopic": {
+        "title": "Theo dõi thương hiệu",
+        "description": "Theo dõi các cuộc thảo luận về thương hiệu của bạn theo thời gian thực."
+      },
+      "international": {
+        "title": "Khám phá nội dung",
+        "description": "Tìm bài đăng, chủ đề và cộng đồng để tương tác đúng mục tiêu."
+      }
+    },
+    "carouselHint": "Dùng con lăn chuột để chuyển ảnh"
+  },
+  "commentsSection": {
+    "badge": "Tính năng 4",
+    "title": "Tìm kiếm bình luận — Khai thác người dùng chính xác",
+    "titleBlue": "Tìm bình luận thông minh và tăng chuyển đổi",
+    "features": {
+      "hotTopic": {
+        "title": "Tìm bình luận thông minh",
+        "description": "Phát hiện tín hiệu chuyển đổi cao như \"xin link\" hay \"mua ở đâu\"."
+      },
+      "international": {
+        "title": "Tăng chuyển đổi",
+        "description": "Trả lời tức thì, thúc đẩy tương tác và doanh số."
+      }
+    },
+    "carouselHint": "Dùng con lăn chuột để chuyển ảnh"
+  },
+  "connectSection": {
+    "badge": "Tính năng 5",
+    "title": "Tương tác nội dung — Động cơ tăng trưởng",
+    "titleBlue": "Bảng điều khiển hợp nhất và tương tác chủ động",
+    "features": {
+      "creation": {
+        "title": "Bảng điều khiển hợp nhất",
+        "description": "Quản lý mọi tương tác ở một nơi."
+      },
+      "distribution": {
+        "title": "Tương tác chủ động",
+        "description": "Tham gia các cuộc thảo luận đang thịnh hành, kết nối với khách hàng tiềm năng. Biến vận hành thụ động thành tăng trưởng lưu lượng chủ động."
+      }
+    },
+    "carouselHint": "Dùng con lăn chuột để chuyển ảnh"
+  },
+  "upcomingSection": {
+    "badge": "Sắp ra mắt",
+    "title": "Nền tảng tăng trưởng và kiếm tiền từ nội dung toàn diện bằng AI",
+    "titleBlue": "Tính năng sắp ra mắt, hãy đón chờ",
+    "features": {
+      "smartImport": {
+        "title": "Nhập thông minh",
+        "description": "Nhập nội dung cũ để sửa lại và phân phối lại nhanh chóng. Ví dụ: đồng bộ bài đăng Xiaohongshu sang YouTube chỉ với một cú nhấp."
+      },
+      "analytics": {
+        "title": "Phân tích nội dung — Dữ liệu toàn phễu",
+        "description": "So sánh đa nền tảng: một nền tảng có thể bóp lưu lượng, nhưng nền tảng khác thì không. Theo dõi toàn trình: đo lường hiệu quả và xây lộ trình đạt hơn 1 triệu người theo dõi."
+      },
+      "aiCreation": {
+        "title": "Tạo nội dung bằng AI — Trợ lý toàn trình",
+        "description": "Viết nội dung bằng AI: tự động tạo tiêu đề, caption và mô tả. Bình luận bằng AI: tương tác chủ động, thu hút lưu lượng. Trình tạo ảnh và thẻ: tăng tốc quy trình nội dung. Hỗ trợ nhiều model AI tạo video và tạo ảnh."
+      },
+      "marketplace": {
+        "title": "Chợ nội dung — Giao dịch và kiếm tiền",
+        "description": "Nhà sáng tạo: bán nội dung trực tiếp, tìm người mua nhanh. Thương hiệu: mua nội dung chất lượng cao có sẵn. Tăng trưởng nhờ AI: cùng dùng AI để kiếm tiền. Cùng nhau kiếm tiền nào!"
+      }
+    }
+  },
+  "downloadSection": {
+    "title": "Sáng tạo mọi lúc, mọi nơi",
+    "titleBlue": "Quản lý dễ dàng cả trên di động",
+    "description": "Với ứng dụng di động AI ToEarn, sự sáng tạo của bạn không còn bị giới hạn ở máy tính. Chúng tôi có cả ứng dụng iOS và Android để bạn thỏa sức sáng tạo mọi lúc, mọi nơi chỉ với một chiếc điện thoại!",
+    "qrCodeText": "Quét mã QR để tải xuống",
+    "appStore": {
+      "text": "Tải về trên",
+      "store": "App Store"
+    },
+    "googlePlay": {
+      "text": "TẢI VỀ TRÊN",
+      "store": "Google Play"
+    }
+  },
+  "enterpriseSection": {
+    "badge": "Dịch vụ doanh nghiệp",
+    "title": "Giải pháp mạng xã hội AI chuyên nghiệp",
+    "titleBlue": "Tiếp sức cho thành công tiếp thị của doanh nghiệp",
+    "subtitle": "Chuyển đổi tiếp thị bằng AI ở doanh nghiệp không chỉ cần công cụ mà còn cần hạ tầng vững chắc. AI ToEarn cung cấp nền tảng đáng tin cậy để đưa năng lực tạo nội dung bằng AI đến nhiều phòng ban, mang lại hiệu quả tiếp thị vượt trội."
+  },
+  "statsSection": {
+    "stats": {
+      "users": {
+        "number": "50K+",
+        "label": "Người dùng"
+      },
+      "platforms": {
+        "number": "15+",
+        "label": "Nền tảng mạng xã hội"
+      },
+      "countries": {
+        "number": "100+",
+        "label": "Quốc gia"
+      },
+      "content": {
+        "number": "5M+",
+        "label": "Nội dung đã đăng"
+      }
+    },
+    "testimonial": {
+      "quote": "Trong bối cảnh tiếp thị nội dung cạnh tranh khốc liệt hiện nay, các công cụ kiểm chứng và sáng tạo nhanh không chỉ hữu ích mà còn là yếu tố sống còn. Với các công ty tiếp thị như chúng tôi, AI ToEarn mang lại giá trị không thể thiếu trong kỷ nguyên AI.",
+      "author": "John Smith",
+      "title": "Giám đốc vận hành nội dung tại một MCN hàng đầu"
+    },
+    "caseStudies": {
+      "timeSaved": {
+        "title": "Thời gian sáng tạo nội dung ước tính tiết kiệm mỗi năm",
+        "number": "50.000 giờ"
+      },
+      "aiAssistant": {
+        "title": "Trợ lý tiếp thị AI: phục vụ hơn 500 khách hàng doanh nghiệp với phân phối nội dung đa nền tảng"
+      }
+    }
+  },
+  "communitySection": {
+    "badge": "Hệ sinh thái cộng đồng",
+    "title": "Tham gia",
+    "titleBlue": "Cộng đồng nhà sáng tạo sôi nổi của chúng tôi",
+    "subtitle": "AI ToEarn được tiếp sức bởi cộng đồng nhà sáng tạo nội dung AI toàn cầu. Hãy tham gia để cùng khám phá những giới hạn vô tận của tiếp thị nội dung bằng AI.",
+    "buttons": {
+      "wechat": "Nhóm WeChat",
+      "community": "Cộng đồng nhà sáng tạo"
+    },
+    "wechatPopup": "Quét mã QR để theo dõi tài khoản chính thức WeChat",
+    "communityPopup": "Quét mã QR để tham gia nhóm cộng đồng",
+    "stats": {
+      "downloads": {
+        "number": "200K+",
+        "label": "Lượt tải"
+      },
+      "members": {
+        "number": "15K",
+        "label": "Thành viên cộng đồng"
+      },
+      "creators": {
+        "number": "500+",
+        "label": "Nhà sáng tạo đang hoạt động"
+      }
+    }
+  },
+  "footer": {
+    "resources": {
+      "title": "Tài nguyên",
+      "links": {
+        "docs": "Tài liệu",
+        "blog": "Blog",
+        "download": "Tải xuống",
+        "education": "Đào tạo",
+        "partner": "Đối tác",
+        "support": "Hỗ trợ",
+        "roadmap": "Lộ trình"
+      }
+    },
+    "company": {
+      "title": "Công ty",
+      "links": {
+        "talk": "Liên hệ",
+        "terms": "Điều khoản dịch vụ",
+        "privacy": "Chính sách quyền riêng tư",
+        "cookies": "Cài đặt cookie",
+        "data": "Thỏa thuận bảo vệ dữ liệu",
+        "marketplace": "Thỏa thuận Marketplace",
+        "brand": "Hướng dẫn thương hiệu"
+      }
+    },
+    "description": "AI ToEarn là giải pháp nền tảng quản lý mạng xã hội trọn gói, từ ý tưởng sáng tạo đến sản xuất nội dung, từ phân phối nội dung đến quản lý tương tác",
+    "social": {
+      "github": "GitHub",
+      "discord": "Discord",
+      "youtube": "YouTube",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter"
+    },
+    "bigText": "Cùng dùng AI để",
+    "copyright": "© 2025 AiToEarn, Corp.",
+    "tagline": "",
+    "dataDeletion": {
+      "title": "Hướng dẫn xóa dữ liệu",
+      "prelaunch": "Ứng dụng của chúng tôi đang trong giai đoạn trước ra mắt và không lưu trữ dữ liệu người dùng thật. Nếu bạn đã tương tác với hệ thống thử nghiệm, hãy liên hệ với chúng tôi để xóa dữ liệu.",
+      "standardTitle": "Quy trình tiêu chuẩn (sau khi ra mắt):",
+      "standardSteps": [
+        "Đăng nhập tài khoản AiToEarn của bạn",
+        "Vào Cài đặt > Quyền riêng tư",
+        "Nhấp \"Yêu cầu xóa tài khoản\"",
+        "Xác nhận sẽ được gửi đến email bạn đã đăng ký"
+      ],
+      "contactTitle": "Liên hệ hỗ trợ:",
+      "contactEmail": "Email: metat@aitoearning.com (chỉ dành cho thắc mắc trước ra mắt)"
+    }
+  },
+  "ecosystem": {
+    "title": "Tìm hiểu AiToEarn",
+    "subtitle": "Hệ sinh thái sáng tạo và kiếm tiền từ nội dung bằng AI",
+    "creator": "Nhà sáng tạo nội dung",
+    "consumer": "Người xem nội dung",
+    "publish": "Đăng nội dung",
+    "publishDesc": "Phân phối đa nền tảng chỉ với một cú nhấp",
+    "publishDetails": [
+      "Douyin, Xiaohongshu (Rednote), WeChat Video, Kuaishou, Bilibili, Tài khoản chính thức WeChat",
+      "TikTok, YouTube, Facebook, Instagram, Threads, Twitter (X), Pinterest, LinkedIn"
+    ],
+    "create": "Sáng tạo nội dung",
+    "createDesc": "AI tạo video, hình ảnh, nội dung chữ",
+    "createDetails": [
+      "Tạo video: Veo3.1, Sora-2",
+      "Tạo và chỉnh sửa ảnh: Nano banana Pro, GPT-image-1.5",
+      "Dựng video: ghép, trộn, xoay, tách, chỉnh tốc độ, cắt khung, chuyển cảnh, hiệu ứng, âm thanh, chữ, bộ lọc và nhiều hơn nữa",
+      "Hiểu video: phân tích nội dung video bằng AI đa phương thức",
+      "Chuyển đổi phong cách video: biến video thật thành phong cách anime, hoạt hình hoặc phác họa",
+      "Dịch video: nhân bản giọng nói, khớp khẩu hình, hỗ trợ tiếng Trung, Anh, Nhật, Hàn, Đức, Pháp, Nga, Thái, Tây Ban Nha, Bồ Đào Nha, Ý và nhiều ngôn ngữ khác",
+      "Cắt clip thông minh: tự động trích đoạn nổi bật từ phim, chương trình truyền hình, livestream và video dài"
+    ],
+    "manage": "Quản lý nội dung",
+    "manageDesc": "Tự động thích, lưu, bình luận",
+    "manageDetails": ["Tự động thích, lưu và bình luận trên nội dung chỉ định"],
+    "analyze": "Phân tích nội dung",
+    "analyzeDesc": "Xu hướng toàn cầu và cảm hứng sáng tạo",
+    "analyzeDetails": ["Chủ đề thịnh hành toàn cầu", "Cảm hứng sáng tạo"],
+    "dashboard": "Bảng dữ liệu",
+    "dashboardDesc": "Phân tích dữ liệu hợp nhất trên các nền tảng",
+    "dashboardDetails": ["Phân tích dữ liệu hợp nhất trên mọi nền tảng"],
+    "trade": "Giao dịch nội dung",
+    "sell": "Bán",
+    "buy": "Mua",
+    "platforms": "Nền tảng được hỗ trợ",
+    "features": {
+      "video": "Tạo video: Veo3.1, Sora-2",
+      "image": "Tạo và chỉnh sửa ảnh: Nano banana Pro, GPT-image-1.5",
+      "edit": "Dựng video: ghép, trộn, xoay, tách, chỉnh tốc độ, cắt khung, chuyển cảnh, hiệu ứng, âm thanh, chữ, bộ lọc và nhiều hơn nữa",
+      "understand": "Hiểu video: phân tích nội dung video bằng AI đa phương thức",
+      "style": "Chuyển đổi phong cách video: biến video thật thành phong cách anime, hoạt hình hoặc phác họa",
+      "translate": "Dịch video: nhân bản giọng nói, khớp khẩu hình, hỗ trợ tiếng Trung, Anh, Nhật, Hàn, Đức, Pháp, Nga, Thái, Tây Ban Nha, Bồ Đào Nha, Ý và nhiều ngôn ngữ khác",
+      "clip": "Cắt clip thông minh: tự động trích đoạn nổi bật từ phim, chương trình truyền hình, livestream và video dài"
+    }
+  }
+}

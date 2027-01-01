@@ -1,0 +1,80 @@
+{
+  "seo": {
+    "title": "Hướng dẫn cập nhật tiện ích - Nâng cấp tiện ích trình duyệt AiToEarn",
+    "description": "Làm theo hướng dẫn có hình minh họa này để tải gói .crx mới nhất và cập nhật tiện ích AiToEarn từ trang quản lý tiện ích.",
+    "keywords": "cập nhật tiện ích, nâng cấp tiện ích trình duyệt, tiện ích AiToEarn, cập nhật thủ công, tiện ích Chrome"
+  },
+  "hero": {
+    "eyebrow": "Quy trình cập nhật thủ công",
+    "title": "Hướng dẫn cập nhật tiện ích",
+    "description": "Nếu AiToEarn báo phiên bản tiện ích hiện tại của bạn đã cũ, hãy làm theo hướng dẫn này để cập nhật bằng gói .crx mới nhất.",
+    "noticeTitle": "Bản cài từ Chrome Web Store thường không cần cập nhật thủ công",
+    "noticeContent": "Nếu bạn cài đặt tiện ích từ Chrome Web Store, thông thường bạn chỉ cần chờ cửa hàng xét duyệt và tự động phát hành.",
+    "summaryLabel": "Thông tin nhanh"
+  },
+  "facts": {
+    "time": "Thời gian ước tính",
+    "timeValue": "Khoảng 1-3 phút",
+    "scenario": "Áp dụng cho",
+    "scenarioValue": "Người dùng tại Trung Quốc đại lục không cài được tiện ích từ Chrome Web Store, hoặc người dùng cần ngay phiên bản mới nhất."
+  },
+  "actions": {
+    "downloadChina": "Tải bản mới nhất (Trung Quốc)",
+    "downloadGithub": "Tải từ GitHub",
+    "viewInstallGuide": "Xem hướng dẫn cài đặt"
+  },
+  "tableOfContents": "Các bước cập nhật",
+  "sections": {
+    "beforeUpdate": "Trước khi bắt đầu",
+    "beforeUpdateDesc": "Xem lại lưu ý sao lưu và xác nhận cách cài đặt hiện tại của bạn trước khi cập nhật bằng gói .crx.",
+    "steps": "Các bước cập nhật",
+    "stepsDesc": "Làm theo 7 bước sau để hoàn tất cập nhật gói tiện ích mới nhất."
+  },
+  "backupNotice": {
+    "title": "Lưu ý quan trọng",
+    "content1": "Nếu trước đây bạn cài đặt tiện ích bằng cách giải nén gói .zip, hãy sao lưu thủ công dữ liệu tiện ích hiện có trước, chẳng hạn như agent và cài đặt tác vụ.",
+    "content2": "Cách cài đặt cũ bằng .zip không tương thích với cách hiện tại. Sau khi cài đặt bằng gói .crx, bạn cần tự gỡ tiện ích cũ cài từ .zip."
+  },
+  "checklist": {
+    "title": "Danh sách kiểm tra trước khi cập nhật",
+    "item1": "Đóng cửa sổ bật lên của tiện ích, trang chi tiết tiện ích và các bảng liên quan trước khi bắt đầu để trạng thái trình duyệt được làm mới hoàn toàn.",
+    "item2": "Để an toàn hơn, hãy sao lưu dữ liệu tiện ích trước, chẳng hạn như agent và cài đặt tác vụ."
+  },
+  "steps": {
+    "step1": {
+      "title": "Tải gói tiện ích mới nhất",
+      "content": "Dùng mục tải xuống ở đầu trang để lấy gói .crx mới nhất.",
+      "caption": "Tải gói tiện ích mới nhất"
+    },
+    "step2": {
+      "title": "Mở thư mục tải xuống",
+      "content": "Mở thư mục chứa gói tiện ích bạn vừa tải xuống.",
+      "caption": "Mở thư mục tải xuống"
+    },
+    "step3": {
+      "title": "Mở trang Quản lý tiện ích",
+      "content": "Vào trang quản lý tiện ích của Chrome để bắt đầu cập nhật thủ công.",
+      "caption": "Mở trang Quản lý tiện ích"
+    },
+    "step4": {
+      "title": "Bật chế độ nhà phát triển",
+      "content": "Bật chế độ dành cho nhà phát triển ở góc trên bên phải trang quản lý tiện ích.",
+      "caption": "Bật chế độ nhà phát triển"
+    },
+    "step5": {
+      "title": "Kéo gói mới nhất vào khu vực tiện ích",
+      "content": "Kéo tệp .crx đã tải xuống trực tiếp vào trang quản lý tiện ích.",
+      "caption": "Kéo gói mới nhất vào khu vực tiện ích"
+    },
+    "step6": {
+      "title": "Nhấn Bật lại để xác nhận cập nhật",
+      "content": "Khi Chrome hiện hộp thoại xác nhận, nhấn “Bật lại” để hoàn tất cập nhật tiện ích.",
+      "caption": "Nhấn Bật lại để xác nhận cập nhật"
+    },
+    "step7": {
+      "title": "Tắt chế độ nhà phát triển",
+      "content": "Sau khi cập nhật xong, bạn có thể tắt chế độ dành cho nhà phát triển.",
+      "caption": "Tắt chế độ nhà phát triển"
+    }
+  }
+}
