@@ -14,7 +14,6 @@ import { ChatInput } from '@/components/Chat/ChatInput'
 import { PlatformIcon } from '@/components/common/PlatformIcon'
 import { useMediaUpload } from '@/hooks/useMediaUpload'
 import { usePlatformInfoList } from '@/hooks/usePlatformMetadata'
-import { useAccountStore } from '@/store/account'
 import { useAgentStore } from '@/store/agent'
 import { useUserStore } from '@/store/user'
 
@@ -256,12 +255,8 @@ export const HomeChat = forwardRef<IHomeChatRef, IHomeChatProps>(
         return
       }
 
-      // 余额不足检查 - 阈值 50（美分）与 LowBalanceAlertProvider 中的 BALANCE_THRESHOLD 一致
-      const creditsBalance = useUserStore.getState().creditsBalance
-      if (creditsBalance < 50) {
-        useAccountStore.getState().setLowBalanceAlertOpen(true)
-        return
-      }
+      // 6M: bỏ kiểm tra số dư credit. Bản tự host không có hệ thống credit (số dư luôn bằng 0),
+      // nên đoạn kiểm tra gốc chặn mọi lần gửi mà không hiện thông báo nào.
 
       // 执行发送逻辑
       doSend()
